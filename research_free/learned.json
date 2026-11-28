@@ -1,35 +1,35 @@
 {
- "updated": "2026-11-28T08:26+05:30",
+ "updated": "2026-11-29T02:10+05:30",
  "posts_measured": 4,
  "engine": {
-  "reels": 1,
+  "reels": 3,
   "ready": false
  },
  "topic_weight": {
-  "accident": 0.76,
-  "civic": 0.0,
-  "crime": 0.48,
-  "education": -0.46,
+  "accident": 0.79,
+  "civic": -0.05,
+  "crime": 0.44,
+  "education": -0.43,
   "jobs": -0.5,
-  "politics": -0.43,
-  "poultry_agri": -0.11,
+  "politics": -0.44,
+  "poultry_agri": -0.1,
   "power_cut": 1.5,
   "sports_culture": -0.39,
-  "temple": -0.12,
-  "weather": -0.06
+  "temple": -0.17,
+  "weather": -0.02
  },
  "topic_n": {
-  "accident": 39,
-  "civic": 80,
-  "crime": 99,
-  "education": 66,
+  "accident": 40,
+  "civic": 85,
+  "crime": 100,
+  "education": 69,
   "jobs": 7,
   "politics": 33,
-  "poultry_agri": 45,
-  "power_cut": 46,
+  "poultry_agri": 48,
+  "power_cut": 47,
   "sports_culture": 14,
-  "temple": 39,
-  "weather": 54
+  "temple": 42,
+  "weather": 57
  },
  "topic_source": {
   "accident": "reference",
@@ -51,10 +51,10 @@
   10
  ],
  "top_openings": [
+  "🚨 கோவையில் அரசுப் பள்ளி மாணவிகளுக்கு பாலியல் தொல்லை: ஆசிரியர் கைது",
   "🏆 கோவை நவக்கரையில் ஏ.ஜே.கே. விளையாட்டு திருவிழா 2026: வரும் 16 முதல் 23 வரை",
-  "🔪 போத்தனூரில் கஞ்சா விற்ற 3 இளைஞர்கள் கைது: 1 கிலோ 300 கிராம் பறிமுதல்",
-  "🌿 காரமடை பரளிக்காடு: பழங்குடியினரால் இயங்கும் சூழல் சுற்றுலா",
-  "⚡ தடாகம் அருகே சார்ஜர் இணைத்தபோது மின்சாரம் பாய்ந்து தொழிலாளி உயிரிழப்பு"
+  "🚔 தொண்டாமுத்தூரில் 58 டபென்டடால் மாத்திரைகளுடன் வாலிபர் கைது",
+  "🌿 காரமடை பரளிக்காடு: பழங்குடியினரால் இயங்கும் சூழல் சுற்றுலா"
  ],
  "avg_watch_s": 7.8,
  "best_topics": [
@@ -64,8 +64,8 @@
  ],
  "weak_topics": [
   "jobs",
-  "education"
+  "politics"
  ],
- "reference_posts_measured": 653,
- "reference_updated": "2026-11-28T07:04+05:30"
+ "reference_posts_measured": 676,
+ "reference_updated": "2026-11-29T01:57+05:30"
 }
