@@ -12,12 +12,6 @@
    "why": "cut day 2026-11-26 has passed",
    "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: நடுவலூர், புனல்வாசல், கிழக்கு ராஜபாளையம், பின்னனூர்"
   },
-  "https://tamil.abplive.com/news/tamil-nadu/tamilnadu-power-shutdown-31-10-2026-kovai-trichy-power-cut-areas-affected-278571#district-section": {
-   "at": "2026-11-25T21:51:02.529417+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "Tamilnadu Power Cut: தமிழகத்தில் நாளை (31-10-2026) எங்கெல்லாம் முழு நேர மின் தடை ? - மின் வாரியத்தின் முழு லிஸ்ட் இதோ"
-  },
   "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/one-more-killed-in-bus-truck-collision/4386375": {
    "at": "2026-11-26T00:55:59.706706+05:30",
    "power_cut": false,
@@ -833,6 +827,18 @@
    "power_cut": false,
    "why": "not this district",
    "title": "கோவை மாவட்டத்தில் நாளை மின்தடை! மின்வாரியம் வெளியிட்ட முக்கிய அறிவிப்பு!"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/tomorrows-power-outage-chennai/4386252": {
+   "at": "2026-11-29T21:50:50.925197+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "நாளைய மின் தடை: சென்னை"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-dindigul/tomorrow-nov-23-power-outage-1-00-am---1-00-pm/4382373": {
+   "at": "2026-11-29T21:50:50.925197+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "நாளை மறுதினம் (நவ.23) மின்தடை (காலை 9:00 – மதியம் 2:00 மணி)"
   }
  },
  "done": {
