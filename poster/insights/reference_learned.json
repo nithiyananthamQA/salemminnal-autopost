@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-29T06:28+05:30",
- "posts_measured": 677,
+ "updated": "2026-11-30T00:28+05:30",
+ "posts_measured": 709,
  "topic_weight": {
-  "education": -0.45,
-  "civic": -0.06,
+  "education": -0.47,
+  "civic": -0.14,
   "jobs": -0.5,
-  "power_cut": 1.5,
-  "sports_culture": -0.41,
-  "politics": -0.45,
-  "crime": 0.42,
-  "weather": -0.03,
-  "accident": 0.76,
-  "poultry_agri": -0.11,
-  "temple": -0.2
+  "power_cut": 1.44,
+  "sports_culture": -0.28,
+  "politics": -0.47,
+  "crime": 0.94,
+  "weather": -0.06,
+  "accident": 0.7,
+  "poultry_agri": -0.14,
+  "temple": -0.29
  },
  "topic_10k_share": {
   "education": 0.04,
@@ -23,7 +23,7 @@
   "politics": 0.0,
   "crime": 0.18,
   "weather": 0.02,
-  "accident": 0.12,
+  "accident": 0.14,
   "poultry_agri": 0.04,
   "temple": 0.12
  },
@@ -32,16 +32,16 @@
  ],
  "topic_n": {
   "education": 69,
-  "civic": 85,
+  "civic": 87,
   "jobs": 7,
   "power_cut": 47,
-  "sports_culture": 14,
+  "sports_culture": 15,
   "politics": 33,
-  "crime": 100,
-  "weather": 57,
-  "accident": 40,
-  "poultry_agri": 48,
-  "temple": 42
+  "crime": 109,
+  "weather": 61,
+  "accident": 43,
+  "poultry_agri": 54,
+  "temple": 43
  },
  "best_hours_ist": [
   0,
@@ -51,15 +51,15 @@
  ],
  "top_openings": [
   "🚨 கோவையில் அரசுப் பள்ளி மாணவிகளுக்கு பாலியல் தொல்லை: ஆசிரியர் கைது",
-  "🏆 கோவை நவக்கரையில் ஏ.ஜே.கே. விளையாட்டு திருவிழா 2026: வரும் 16 முதல் 23 வரை",
   "🚔 தொண்டாமுத்தூரில் 58 டபென்டடால் மாத்திரைகளுடன் வாலிபர் கைது",
+  "🏆 கோவை நவக்கரையில் ஏ.ஜே.கே. விளையாட்டு திருவிழா 2026: வரும் 16 முதல் 23 வரை",
   "🌿 காரமடை பரளிக்காடு: பழங்குடியினரால் இயங்கும் சூழல் சுற்றுலா"
  ],
  "avg_watch_s": 7.8,
  "best_topics": [
   "power_cut",
-  "accident",
-  "crime"
+  "crime",
+  "accident"
  ],
  "weak_topics": [
   "jobs",
