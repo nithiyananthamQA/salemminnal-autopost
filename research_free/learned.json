@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-29T02:10+05:30",
+ "updated": "2026-11-29T07:05+05:30",
  "posts_measured": 4,
  "engine": {
   "reels": 3,
   "ready": false
  },
  "topic_weight": {
-  "accident": 0.79,
-  "civic": -0.05,
-  "crime": 0.44,
-  "education": -0.43,
+  "accident": 0.76,
+  "civic": -0.06,
+  "crime": 0.42,
+  "education": -0.45,
   "jobs": -0.5,
-  "politics": -0.44,
-  "poultry_agri": -0.1,
+  "politics": -0.45,
+  "poultry_agri": -0.11,
   "power_cut": 1.5,
-  "sports_culture": -0.39,
-  "temple": -0.17,
-  "weather": -0.02
+  "sports_culture": -0.41,
+  "temple": -0.2,
+  "weather": -0.03
  },
  "topic_n": {
   "accident": 40,
@@ -64,8 +64,8 @@
  ],
  "weak_topics": [
   "jobs",
-  "politics"
+  "education"
  ],
- "reference_posts_measured": 676,
- "reference_updated": "2026-11-29T01:57+05:30"
+ "reference_posts_measured": 677,
+ "reference_updated": "2026-11-29T06:28+05:30"
 }
