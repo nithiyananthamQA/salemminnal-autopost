@@ -1,29 +1,5 @@
 {
  "seen": {
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/tomorrow-power-outage-chennai/4360075": {
-   "at": "2026-11-25T15:50:50.676708+05:30",
-   "power_cut": false,
-   "why": "other district",
-   "title": "நாளை மின் தடை: சென்னை"
-  },
-  "https://tamil.abplive.com/news/salem/salem-power-cut-26-11-2026-know-timings-areas-affected-by-power-shutdown-280535#district-section": {
-   "at": "2026-11-25T15:50:50.676708+05:30",
-   "power_cut": true,
-   "why": "",
-   "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: பல்வேறு பகுதிகளில் (நவம்பர் 26, 2026, வியாழக்கிழமை) மின் பாதையில் பராமரிப்புப் பணிகள் நடைபெற உள்ளதால், காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை மின்சாரம் தடை"
-  },
-  "https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-26-11-2026-know-timings-areas-affected-by-power-shutdown-280532#district-section": {
-   "at": "2026-11-25T15:50:50.676708+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "coimbatore power cut: கோவையில் நாளை (26-11-2026) எந்தெந்த இடங்களில் மின் தடை? - மின்வாரியம் வெளியிட்ட லிஸ்ட்"
-  },
-  "https://tamil.abplive.com/news/trichy/trichy-power-cut-26-11-2026-know-timings-areas-affected-by-power-shutdown-280534#district-section": {
-   "at": "2026-11-25T15:50:50.676708+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "Trichy Power Cut: திருச்சியில் நாளை (26-11-2026) எங்கெல்லாம் கரண்ட் கட்? - மின் வாரியம் வெளியிட்ட லிஸ்ட்"
-  },
   "https://www.dinamalar.com/news/tamil-nadu-district-news-virudhunagar/power-outage-today-nov-26/4385733": {
    "at": "2026-11-25T16:50:55.338178+05:30",
    "power_cut": false,
@@ -920,14 +896,6 @@
   }
  },
  "done": {
-  "C16cb837": {
-   "id": "C16cb837",
-   "url": "https://tamil.abplive.com/news/salem/salem-power-cut-26-11-2026-know-timings-areas-affected-by-power-shutdown-280535#district-section",
-   "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: பல்வேறு பகுதிகளில் (நவம்பர் 26, 2026, வியாழக்கிழமை) மின் பாதையில் பராமரிப்புப் பணிகள் நடைபெற உள்ளதால், காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை மின்சாரம் தடை",
-   "published": "2026-11-25T15:42:52+05:30",
-   "cut_day": "2026-11-26",
-   "at": "2026-11-25T15:50:50.676708+05:30"
-  },
   "C160966f": {
    "id": "C160966f",
    "url": "https://tamil.samayam.com/tamil-nadu/news/power-outage-in-tamilnadu-on-november-27-2026-due-to-maintenance-work/articleshow/136183551.cms#district-section",
