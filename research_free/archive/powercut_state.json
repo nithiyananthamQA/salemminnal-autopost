@@ -749,6 +749,18 @@
    "power_cut": true,
    "why": "cut day 2026-11-27 has passed",
    "title": "சேலம் மாவட்டத்தில் நாளை (27-11-2026) மின்தடை: பல்வேறு பகுதிகளில் (நவம்பர் 27, 2026, வெள்ளிக்கிழமை) மின் பாதையில் பராமரிப்புப் பணிகள் நடைபெற உள்ளதால், காலை 9 மணி முதல் மதியம் 2 மணி வரை மின்சாரம் தடை செ"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-kancheepuram/power-outage-due-to-scattered-plants-on-complaint-box-power-lines-agriculture-affected/4390098": {
+   "at": "2026-11-30T18:50:54.665250+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "மின்கம்பிகளில் படர்ந்த செடிகளால் மின்தடை: விவசாயம் பாதிப்பு"
+  },
+  "https://www.dinamalar.com/amp/news/tamil-nadu-district-news-kancheepuram/power-outage-due-to-scattered-plants-on-complaint-box-power-lines-agriculture-affected/4390098": {
+   "at": "2026-11-30T18:50:54.665250+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "மின்கம்பிகளில் படர்ந்த செடிகளால் மின்தடை: விவசாயம் பாதிப்பு"
   }
  },
  "done": {},

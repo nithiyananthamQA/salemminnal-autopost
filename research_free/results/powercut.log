@@ -1,24 +1,4 @@
-17:51:44 from_google 'சேலம் மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:52:25 from_google 'சேலம் மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:53:05 from_google 'நாளைய மின்தடை சேலம்' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:53:49 from_google 'நாளைய மின்தடை சேலம்' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:54:29 from_google 'ஆத்தூர் மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:55:13 from_google 'ஆத்தூர் மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:55:53 from_google 'மேட்டூர் மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:56:31 from_google 'மேட்டூர் மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:57:15 from_google 'ஓமலூர் மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:57:54 from_google 'ஓமலூர் மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:58:38 from_google 'எடப்பாடி மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:59:19 from_google 'எடப்பாடி மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-17:59:55 from_google 'ஏற்காடு மின்தடை' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:00:34 from_google 'ஏற்காடு மின்தடை' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:01:18 from_google 'சேலம் மின் நிறுத்தம்' dinamani.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:01:56 from_google 'சேலம் மின் நிறுத்தம்' dinamalar.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:02:39 from_google 'தமிழகத்தில் நாளை மின்தடை' tamil.news18.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:03:19 from_google 'தமிழகத்தில் நாளை மின்தடை' tamil.abplive.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:04:00 from_google 'தமிழகத்தில் நாளை மின்தடை' tamil.samayam.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:04:41 from_google 'தமிழ்நாட்டில் நாளை மின்தடை பகுதிகள்' tamil.news18.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:05:25 from_google 'தமிழ்நாட்டில் நாளை மின்தடை பகுதிகள்' tamil.abplive.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:06:06 from_google 'தமிழ்நாட்டில் நாளை மின்தடை பகுதிகள்' tamil.samayam.com failed: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc
-18:06:06 skipped: could not open=4
-18:06:06 no new power-cut notice
+18:51:50   other district: மின்கம்பிகளில் படர்ந்த செடிகளால் மின்தடை: விவசாயம் பாதிப்பு <https://www.dinamalar.com/news/tamil-nadu-district-news-kancheepuram/power-outage-due-to-scattered-plants-on-complaint-box-power-lines-agriculture-affected/4390098>
+18:51:52   other district: மின்கம்பிகளில் படர்ந்த செடிகளால் மின்தடை: விவசாயம் பாதிப்பு <https://www.dinamalar.com/amp/news/tamil-nadu-district-news-kancheepuram/power-outage-due-to-scattered-plants-on-complaint-box-power-lines-agriculture-affected/4390098>
+18:51:52 skipped: could not open=6, other district=2
+18:51:52 no new power-cut notice
