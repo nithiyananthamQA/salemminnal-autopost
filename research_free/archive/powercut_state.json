@@ -6,12 +6,6 @@
    "why": "cut day 2026-11-26 has passed",
    "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: நடுவலூர், புனல்வாசல், கிழக்கு ராஜபாளையம், பின்னனூர்"
   },
-  "https://tamil.samayam.com/tamil-nadu/news/power-outage-in-tamilnadu-on-november-27-2026-due-to-maintenance-work/articleshow/136183551.cms#district-section": {
-   "at": "2026-11-26T14:50:52.206170+05:30",
-   "power_cut": true,
-   "why": "",
-   "title": "சேலம் மாவட்டத்தில் நாளை (27-11-2026) மின்தடை: மின் தடை பகுதிகள்:- காலை 9 மணி முதல் பிற்பகல் 2 மணி வரை:சத்திரப்பட்டி, நரசிங்கபுரம், சாணிப்பட்டி, சேர்வைக்காரன்பட்டி"
-  },
   "https://tamil.abplive.com/news/salem/salem-power-cut-27-11-2026-know-timings-areas-affected-by-power-shutdown-280608#district-section": {
    "at": "2026-11-26T15:50:53.386253+05:30",
    "power_cut": true,
@@ -773,17 +767,15 @@
    "power_cut": false,
    "why": "other district",
    "title": "தங்கச்சிமடத்தில் அடிக்கடி மின்தடை மக்கள் பாதிப்பு"
+  },
+  "https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-27-11-2026-know-timings-areas-affected-by-power-shutdown-280606#district-section": {
+   "at": "2026-11-30T14:50:50.038036+05:30",
+   "power_cut": false,
+   "why": "not this district",
+   "title": "coimbatore power cut: கோவையில் நாளை (27-11-2026) எத்தனை இடங்களில் மின் தடை ? - மின்வாரியம் வெளியிட்ட லிஸ்ட்"
   }
  },
  "done": {
-  "C160966f": {
-   "id": "C160966f",
-   "url": "https://tamil.samayam.com/tamil-nadu/news/power-outage-in-tamilnadu-on-november-27-2026-due-to-maintenance-work/articleshow/136183551.cms#district-section",
-   "title": "சேலம் மாவட்டத்தில் நாளை (27-11-2026) மின்தடை: மின் தடை பகுதிகள்:- காலை 9 மணி முதல் பிற்பகல் 2 மணி வரை:சத்திரப்பட்டி, நரசிங்கபுரம், சாணிப்பட்டி, சேர்வைக்காரன்பட்டி",
-   "published": "2026-11-26T13:31:05+05:30",
-   "cut_day": "2026-11-27",
-   "at": "2026-11-26T14:50:52.206170+05:30"
-  },
   "Ccfef655": {
    "id": "Ccfef655",
    "url": "https://tamil.abplive.com/news/salem/salem-power-cut-27-11-2026-know-timings-areas-affected-by-power-shutdown-280608#district-section",
@@ -794,10 +786,6 @@
   }
  },
  "retried": {
-  "C160966f": {
-   "n": 1,
-   "at": "2026-11-26T14:50:52.206170+05:30"
-  },
   "Ccfef655": {
    "n": 2,
    "at": "2026-11-26T15:50:53.386253+05:30"
