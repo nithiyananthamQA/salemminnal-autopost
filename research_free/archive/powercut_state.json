@@ -24,12 +24,6 @@
    "why": "power cut is today (27 Nov) - posted only before its day",
    "title": "சேலம் மாவட்டத்தில் நாளை (27-11-2026) மின்தடை: சத்திரப்பட்டி, நரசிங்கபுரம், சாணிப்பட்டி, சேர்வைக்காரன்பட்டி"
   },
-  "https://tamil.abplive.com/news/coimbatore/coimbatore-power-cut-27-11-2026-know-timings-areas-affected-by-power-shutdown-280606/amp#district-section": {
-   "at": "2026-11-26T19:50:57.962648+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "coimbatore power cut: கோவையில் நாளை (27-11-2026) எத்தனை இடங்களில் மின் தடை ? - மின்வாரியம் வெளியிட்ட"
-  },
   "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/three-ration-shops-to-be-expanded-into-multi-purpose-retail-outlets-in-salem-district/4387289": {
    "at": "2026-11-27T00:38:37.083939+05:30",
    "power_cut": false,
@@ -761,6 +755,18 @@
    "power_cut": false,
    "why": "other district",
    "title": "மின்கம்பிகளில் படர்ந்த செடிகளால் மின்தடை: விவசாயம் பாதிப்பு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-thiruvallur/30-booked-for-protesting-against-power-cuts/4390312": {
+   "at": "2026-11-30T19:50:52.226126+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "மின்தடையை கண்டித்து மறியலில் ஈடுபட்ட 30 பேர் மீது வழக்கு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-madurai/tomorrow-dec-2-resistor/4390267": {
+   "at": "2026-11-30T19:50:52.226126+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "நாளை மறுதினம் (டிச.2) மின்தடை"
   }
  },
  "done": {},
