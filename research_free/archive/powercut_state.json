@@ -767,6 +767,18 @@
    "power_cut": false,
    "why": "other district",
    "title": "நாளை மறுதினம் (டிச.2) மின்தடை"
+  },
+  "https://www.dinamalar.com/amp/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4390292": {
+   "at": "2026-11-30T20:50:47.994004+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "நாளை மறுதினம்(டிச.2) மின் நிறுத்தம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4390292": {
+   "at": "2026-11-30T20:50:47.994004+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "நாளை மறுதினம்(டிச.2) மின் நிறுத்தம்"
   }
  },
  "done": {},
