@@ -1,154 +1,10 @@
 {
  "seen": {
-  "https://tamil.abplive.com/news/salem/salem-power-cut-26-11-2026-know-timings-areas-affected-by-power-shutdown-280535/amp#district-section": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "power cut is today (26 Nov) - posted only before its day",
-   "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: பல்வேறு பகுதிகளில் (நவம்பர் 26, 2026, வியாழக்கிழமை) மின் பாதையில் பராமரிப்புப் பணிகள் நடைபெற உள்ளதால், காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை மின்சாரம் தடை"
-  },
   "https://tamil.abplive.com/news/tamil-nadu/tamilnadu-power-shutdown-26-11-2026-kovai-trichy-power-cut-areas-affected-280556#district-section": {
    "at": "2026-11-27T08:50:59.069402+05:30",
    "power_cut": true,
    "why": "cut day 2026-11-26 has passed",
    "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: நடுவலூர், புனல்வாசல், கிழக்கு ராஜபாளையம், பின்னனூர்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/one-more-killed-in-bus-truck-collision/4386375": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "பஸ் மோதிய விபத்து மேலும் ஒருவர் பலி"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/labourer-killed-in-accident-organs-donated/4386372": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "விபத்தில் தொழிலாளி பலி உடல் உறுப்புகள் தானம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bihar-man-gets-double-life-for-killing-couple-stealing-10-sovereigns/4386371": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "தம்பதியை கொன்று 10 சவரன் திருட்டு பீஹார் வாலிபருக்கு ‘இரட்டை ஆயுள்’"
-  },
-  "https://tamil.abplive.com/news/tamil-nadu/tamilnadu-power-shutdown-26-11-2026-kovai-trichy-power-cut-areas-affected-280556/amp#district-section": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "power cut is today (26 Nov) - posted only before its day",
-   "title": "சேலம் மாவட்டத்தில் நாளை (26-11-2026) மின்தடை: நடுவலூர், புனல்வாசல், கிழக்கு ராஜபாளையம், பின்னனூர்"
-  },
-  "https://tamil.abplive.com/news/chennai/chennai-power-cut-areas-27-11-2026-check-power-shutdown-scheduled-on-november-27th-280565#district-section": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "Chennai Power Cut: சென்னையில் நாளை மறுநாள் எந்தெந்த இடங்களில் மின்தடை! எத்தனை மணிநேரம்! இதோ லிஸ்ட்!"
-  },
-  "https://tamil.abplive.com/news/chennai/chennai-power-cut-areas-27-11-2026-check-power-shutdown-scheduled-on-november-27th-280565/amp#district-section": {
-   "at": "2026-11-26T00:55:59.706706+05:30",
-   "power_cut": false,
-   "why": "not this district",
-   "title": "Chennai Power Cut: சென்னையில் நாளை மறுநாள் எந்தெந்த இடங்களில் மின்தடை! எத்தனை மணிநேரம்!"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bjp-lawyers-stage-protest/4386523": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "பா.ஜ., வக்கீல் பிரிவு ஆர்ப்பாட்டம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/50-farmersunions-take-out-protest-rally-demanding-complete-crop-loan-waiver/4386525": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "பயிர் கடன் முழு தள்ளுபடி கேட்டு 50 விவசாய சங்கத்தினர் போர்க்கொடி"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/announcement-of-special-train/4386539": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "சிறப்பு ரயில் அறிவிப்பு"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/3rd-eye-yoga-centre/4386542": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "அன்னதானம் வழங்கிய 3ம் கண் யோகா மையம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/complaint-to-government-land-occupancy-police-/4386546": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "அரசு நிலம் ஆக்கிரமிப்பு போலீசில் வி.ஏ.ஓ., புகார்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/councillor-complains-of-worms-in-drinking-water/4386545": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "குடிநீரில் புழுக்கள் கவுன்சிலர் புகார்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/goondas-for-the-5th-time-in-a-row/4386544": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "தொடர்ந்து வழிப்பறி 5ம் முறை குண்டாஸ்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/campaign-for-/4386543": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "சி.ஐ.டி.யு., சார்பில் பிரசார இயக்கம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/farmers-lay-siege-to-veterinary-hospital/4386541": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "கால்நடை மருத்துவமனையை முற்றுகையிட்ட விவசாயிகள்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/free-self-defence-training-for-crores-of-people-launched/4386540": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "இலவசமாக கோடி பேருக்கு தற்காப்பு பயிற்சி தொடக்கம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/assault-on-the-house-owner-arrested/4386538": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "ஹவுஸ் ஓனரை தாக்கியவர் கைது"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/16-year-old-case-against-5-people-including-the-man-who-forced-the-marriage-of-the-girl/4386537": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "16 வயது சிறுமிக்கு கட்டாய திருமணம் மணந்தவர் உள்பட 5 பேர் மீது வழக்கு"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/crop-loan-waiver-for-farmers/4386532": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "பயிர் கடன் தள்ளுபடி பெற்ற விவசாயிகளுக்கு சலுகை"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rs-4-crore-bank-loan-to-17-entrepreneurs/4386531": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "17 தொழில் முனைவோருக்கு ரூ.4 கோடி வங்கி கடன் வழங்கல்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/elderly-man-gets-modern-brain-treatment-at-taran-hospital/4386530": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "not a power cut",
-   "title": "தரண் மருத்துவமனையில் முதியவருக்கு நவீன மூளை சிகிச்சை"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-viluppuram/todays-power-outage-villupuram/4386404": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "other district",
-   "title": "நாளைய(நவ.26) மின்தடை: விழுப்புரம்"
-  },
-  "https://www.dinamalar.com/news/tamil-nadu-district-news-dindigul/tomorrow-nov-27-power-outage-1-00-am---1-00-pm/4386458": {
-   "at": "2026-11-26T05:50:50.855410+05:30",
-   "power_cut": false,
-   "why": "other district",
-   "title": "நாளை (நவ.27) மின் தடை (காலை 9:00 – மதியம் 2:00 மணி)"
   },
   "https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Nov/21/power-outage-tomorrow-goundampalayam": {
    "at": "2026-11-26T06:50:53.157939+05:30",
@@ -845,6 +701,108 @@
    "power_cut": false,
    "why": "not a power cut",
    "title": "ஓமலூர் பஸ் ஸ்டாண்டில் தொடரும் குற்றங்கள் போலீஸ் கண்காணிப்பை தீவிரப்படுத்த வலியுறுத்தல்"
+  },
+  "https://www.dinamani.com/all-editions/edition-madurai/ramanathapuram/2026/Nov/29/%E0%AE%AA%E0%AE%B0%E0%AE%AE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AE%BF-%E0%AE%B5%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%87%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AF%81-%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A4%E0%AE%9F%E0%AF%88": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "other district",
+   "title": "பரமக்குடி வடக்குப் பிரிவில் இன்று மின்தடை"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/if-you-are-born-there-will-be-a-way-in-january-there-will-be-a-change-former-minister-arudam/4389891": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "தை பிறந்தால் வழி பிறக்கும்; ஜனவரியில் மாற்றம் நிகழும் முன்னாள் அமைச்சர் ஆரூடம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/the-dilapidated-kapi-road-when-is-the-tarpaulin/4389911": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "சீரழிந்த கப்பி சாலை; தார்ச்சாலை எப்போது?"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mettur-records-99--rains-in-6-days/4389908": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "மேட்டூரில் 6 நாளில் 99 மி.மீ., மழை பதிவு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/this-is-veppam-patty/4389905": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "அட நம்புங்க... இதுதாங்க வேடப்பட்டி ஏரி வனத்துறை அலட்சியத்தால் வனமாக மாறியது..."
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/wandering-in-the-temple-of-arunasaleswarar-devotees/4389915": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "அருணாசலேஸ்வரர் கோவிலில் அலைமோதிய பக்தர்கள்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rainwater-harvesting-awareness-at-home/4389914": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "வீடுகளில் மழைநீர் சேகரிப்பு விழிப்புணர்வு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/environmental-impact-of-meat-on-the-road/4389913": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "சாலையில் இறைச்சி சுற்றுச்சூழல் பாதிப்பு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/20-booked-for-land-encroachment/4389912": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "நில ஆக்கிரமிப்பு 20 பேர் மீது வழக்கு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/no-city-guide-boards-commuters-stranded/4389910": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "ஊர் வழிகாட்டி பலகைகள் இல்லை வெளியூர் வாகன ஓட்டிகள் தவிப்பு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/the-decline-in-the-number-of-tourists/4389909": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "சுற்றுலா பயணியர் எண்ணிக்கை சரிவு"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/dmk-donates-blood-on-udhayanidhis-birthday/4389907": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "உதயநிதி பிறந்தநாள் தி.மு.க.,வினர் ரத்த தானம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/41-passengers-on-board-kashi-tamil-sangamam-train/4389906": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "காசி தமிழ் சங்கமம் ரயிலில் 41 பேர் பயணம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/225-alcoholic-seized-run-away-by-old-man/4389903": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "225 மதுபாட்டில் பறிமுதல் முதியவர் தப்பி ஓட்டம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/today-is-the-flag-hoisting-of-the-mata-festival/4389902": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "இன்று மாதா திருவிழா கொடியேற்றம்"
+  },
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/want-a-private-job/4389901": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not a power cut",
+   "title": "தனியார் வேலை வேண்டுமா? 12ல் அம்மாபேட்டை வாங்க..."
+  },
+  "https://www.dinamalar.com/amp/news/puducherry/today-s-power-outage-puducherry/4389434": {
+   "at": "2026-11-30T05:50:52.074562+05:30",
+   "power_cut": false,
+   "why": "not this district",
+   "title": "இன்றைய மின் தடை: புதுச்சேரி"
   }
  },
  "done": {
