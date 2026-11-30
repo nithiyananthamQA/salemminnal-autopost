@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-30T02:10+05:30",
+ "updated": "2026-11-30T07:41+05:30",
  "posts_measured": 4,
  "engine": {
   "reels": 4,
   "ready": false
  },
  "topic_weight": {
-  "accident": 0.7,
-  "civic": -0.14,
-  "crime": 0.94,
-  "education": -0.47,
+  "accident": 0.72,
+  "civic": -0.15,
+  "crime": 0.96,
+  "education": -0.48,
   "jobs": -0.5,
-  "politics": -0.47,
-  "poultry_agri": -0.14,
-  "power_cut": 1.44,
-  "sports_culture": -0.28,
-  "temple": -0.29,
-  "weather": -0.06
+  "politics": -0.48,
+  "poultry_agri": -0.16,
+  "power_cut": 1.43,
+  "sports_culture": -0.29,
+  "temple": -0.3,
+  "weather": -0.07
  },
  "topic_n": {
-  "accident": 43,
+  "accident": 44,
   "civic": 87,
-  "crime": 109,
+  "crime": 110,
   "education": 69,
   "jobs": 7,
   "politics": 33,
@@ -52,9 +52,9 @@
  ],
  "top_openings": [
   "🚨 கோவையில் அரசுப் பள்ளி மாணவிகளுக்கு பாலியல் தொல்லை: ஆசிரியர் கைது",
+  "🚨 போக்குவரத்து அபராதம் போல் மெசேஜ்: கோவையில் ரூ.5.74 லட்சம் மோசடி",
   "🚔 தொண்டாமுத்தூரில் 58 டபென்டடால் மாத்திரைகளுடன் வாலிபர் கைது",
-  "🏆 கோவை நவக்கரையில் ஏ.ஜே.கே. விளையாட்டு திருவிழா 2026: வரும் 16 முதல் 23 வரை",
-  "🌿 காரமடை பரளிக்காடு: பழங்குடியினரால் இயங்கும் சூழல் சுற்றுலா"
+  "🏆 கோவை நவக்கரையில் ஏ.ஜே.கே. விளையாட்டு திருவிழா 2026: வரும் 16 முதல் 23 வரை"
  ],
  "avg_watch_s": 7.8,
  "best_topics": [
@@ -66,6 +66,6 @@
   "jobs",
   "education"
  ],
- "reference_posts_measured": 709,
- "reference_updated": "2026-11-30T00:28+05:30"
+ "reference_posts_measured": 711,
+ "reference_updated": "2026-11-30T06:33+05:30"
 }
